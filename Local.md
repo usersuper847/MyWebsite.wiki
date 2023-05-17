@@ -1,1 +1,0 @@
-This page opens local directory.
