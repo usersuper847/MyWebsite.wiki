@@ -1,2 +1,2 @@
 *** 
-This page opens sidebar 
+This page opens MyWebsite_Sidebar.
